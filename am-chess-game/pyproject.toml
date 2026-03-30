@@ -1,0 +1,19 @@
+[project]
+name = "am-chess-game"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "pandas>=3.0.1",
+    "pydantic>=2.12.5",
+    "seaborn>=0.13.2",
+    "typing>=3.10.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+    "notebook>=7.5.5",
+]
